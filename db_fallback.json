@@ -1,0 +1,144 @@
+{
+  "users": [
+    {
+      "_id": "665f80b2a759048a12345601",
+      "name": "Arjun Sharma",
+      "email": "arjun@aitr.edu.in",
+      "bio": "Placed at Google. Love helping juniors crack FAANG interviews. Strong in ML, Python, and C++.",
+      "linkedin": "https://linkedin.com/in/arjun-sharma",
+      "availability": "Weekends only",
+      "teaches": [
+        "Python",
+        "Machine Learning",
+        "C++"
+      ],
+      "learns": [
+        "UI/UX Design",
+        "React"
+      ],
+      "experienceLevel": "Advanced",
+      "badge": "🟢 Verified Mentor",
+      "points": 450,
+      "level": 12,
+      "rank": "Survivor",
+      "avatar": "avatar1"
+    },
+    {
+      "_id": "665f80b2a759048a12345602",
+      "name": "Priya Patel",
+      "email": "priya@aitr.edu.in",
+      "bio": "Full-stack developer. Expert in React, Node.js, and Cloud architectures.",
+      "linkedin": "https://linkedin.com/in/priya-patel",
+      "availability": "Weekdays post 5 PM",
+      "teaches": [
+        "React",
+        "Web Development",
+        "Node.js"
+      ],
+      "learns": [
+        "Guitar",
+        "Figma"
+      ],
+      "experienceLevel": "Advanced",
+      "badge": "🟢 Verified Mentor",
+      "points": 220,
+      "level": 8,
+      "rank": "Contestant",
+      "avatar": "avatar2"
+    },
+    {
+      "_id": "665f80b2a759048a12345603",
+      "name": "Neel Mukherjee",
+      "email": "neel@aitr.edu.in",
+      "bio": "Backend enthusiast. Proficient in Node.js, Express, Docker, and AWS.",
+      "linkedin": "https://linkedin.com/in/neel-m",
+      "availability": "Tuesdays & Thursdays",
+      "teaches": [
+        "Node.js",
+        "Express",
+        "Docker"
+      ],
+      "learns": [
+        "Data Science",
+        "Machine Learning"
+      ],
+      "experienceLevel": "Intermediate",
+      "badge": "🔵 Industry Certified",
+      "points": 310,
+      "level": 10,
+      "rank": "Survivor",
+      "avatar": "avatar3"
+    },
+    {
+      "_id": "665f80b2a759048a12345604",
+      "name": "Harsh Vardhan",
+      "email": "harsh@aitr.edu.in",
+      "bio": "Deep learning engineer. Working on advanced AI/ML models at a local startup.",
+      "linkedin": "https://linkedin.com/in/harsh-v",
+      "availability": "Saturdays 10 AM - 4 PM",
+      "teaches": [
+        "Deep Learning",
+        "PyTorch",
+        "Data Science"
+      ],
+      "learns": [
+        "Public Speaking",
+        "React"
+      ],
+      "experienceLevel": "Advanced",
+      "badge": "🟢 Verified Mentor",
+      "points": 150,
+      "level": 5,
+      "rank": "Contestant",
+      "avatar": "avatar4"
+    },
+    {
+      "_id": "665f80b2a759048a12345605",
+      "name": "Rohit Agarwal",
+      "email": "rohit@aitr.edu.in",
+      "bio": "Flutter developer. Built 4 apps currently live on Google Play.",
+      "linkedin": "https://linkedin.com/in/rohit-a",
+      "availability": "Flexible",
+      "teaches": [
+        "Flutter",
+        "Dart",
+        "App Development"
+      ],
+      "learns": [
+        "Node.js",
+        "AWS"
+      ],
+      "experienceLevel": "Intermediate",
+      "badge": "🟡 Community Verified",
+      "points": 180,
+      "level": 6,
+      "rank": "Contestant",
+      "avatar": "avatar5"
+    },
+    {
+      "_id": "665f80b2a759048a12345606",
+      "name": "Piyush Jain",
+      "email": "piyush@aitr.edu.in",
+      "bio": "Data Scientist. Statistics and ML foundation. Can help you with math.",
+      "linkedin": "https://linkedin.com/in/piyush-j",
+      "availability": "Wednesdays after 2 PM",
+      "teaches": [
+        "Data Science",
+        "Python",
+        "Statistics"
+      ],
+      "learns": [
+        "Node.js",
+        "Web Development"
+      ],
+      "experienceLevel": "Advanced",
+      "badge": "🟢 Verified Mentor",
+      "points": 90,
+      "level": 3,
+      "rank": "Recruit",
+      "avatar": "avatar6"
+    }
+  ],
+  "requests": [],
+  "sessions": []
+}
